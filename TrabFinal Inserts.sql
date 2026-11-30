@@ -1,5 +1,3 @@
-
--- 1) REGIAO: IDs de 1 a 6
 INSERT INTO regiao (nome) VALUES
     ('LCK'),
     ('LPL'),
@@ -8,11 +6,9 @@ INSERT INTO regiao (nome) VALUES
     ('LCP'),
     ('CBLOL');
 
--- 2) EVENTO: ID 1
 INSERT INTO evento (nome, localizacao, qtde_equipes, custo) VALUES
     ('Worlds 2026 - League of Legends', 'Los Angeles, Allen e Brooklyn, Estados Unidos', 19, 22000000);
 
--- 3) JOGADOR: IDs de 1 a 95; emails ficticios no padrao nickname@email.com
 INSERT INTO jogador (nome, email, nickname) VALUES
     ('Kim Gi-in', 'kiin@email.com', 'Kiin'),
     ('Kim Geon-bu', 'canyon@email.com', 'Canyon'),
@@ -44,16 +40,16 @@ INSERT INTO jogador (nome, email, nickname) VALUES
     ('Zhuo Ding', 'knight@email.com', 'Knight'),
     ('Park Do-hyeon', 'viper@email.com', 'Viper'),
     ('Luo Wen-jun', 'on@email.com', 'ON'),
+    ('Bai Jia-hao', '369@email.com', '369'),
+    ('Gao Tian-liang', 'tian@email.com', 'Tian'),
+    ('Lin Jian', 'creme@email.com', 'Creme'),
+    ('Yu Wen-bo', 'jackeylove@email.com', 'JackeyLove'),
+    ('Wang Xu-zhuo', 'zhuo@email.com', 'Zhuo'),
     ('Kang Seung-lok', 'theshy@email.com', 'TheShy'),
     ('Yan Yang-wei', 'wei@email.com', 'Wei'),
     ('Song Eui-jin', 'rookie@email.com', 'Rookie'),
-    ('Zou Wei', 'assum@email.com', 'Assum'),
+    ('Zi Jia-qi', 'jiaqi@email.com', 'JiaQi'),
     ('Tian Ye', 'meiko@email.com', 'Meiko'),
-    ('Noh Tae-yoon', 'burdol@email.com', 'Burdol'),
-    ('Yang Cui-Heng', 'heng@email.com', 'Heng'),
-    ('Lin Yu-Hong', 'tangyuan@email.com', 'Tangyuan'),
-    ('Qiu Guo-Bin', 'shaoye@email.com', 'Shaoye'),
-    ('Liu Qing-Song', 'crisp@email.com', 'Crisp'),
     ('Sergen Çelik', 'brokenblade@email.com', 'BrokenBlade'),
     ('Rudy Semaan', 'skewmond@email.com', 'SkewMond'),
     ('Rasmus Winther', 'caps@email.com', 'Caps'),
@@ -69,16 +65,6 @@ INSERT INTO jogador (nome, email, nickname) VALUES
     ('Kang Ye-hoo', 'kyeahoo@email.com', 'Kyeahoo'),
     ('Caliste Henry-Hennebert', 'caliste@email.com', 'Caliste'),
     ('Alan Cwalina', 'busio@email.com', 'Busio'),
-    ('Volodymyr Sorokin', 'maynter@email.com', 'Maynter'),
-    ('Enes Uçan', 'rhilech@email.com', 'Rhilech'),
-    ('Yoon Sung-won', 'poby@email.com', 'Poby'),
-    ('Lee Jae-hoon', 'samd@email.com', 'SamD'),
-    ('Polat Furkan Çiçek', 'parus@email.com', 'Parus'),
-    ('Kaan Okan', 'naaknako@email.com', 'Naak Nako'),
-    ('Linas Nauncikas', 'lyncas@email.com', 'Lyncas'),
-    ('An Hyeon-seo', 'fiesta@email.com', 'FIESTA'),
-    ('Matyáš Orság', 'carzzy@email.com', 'Carzzy'),
-    ('Kadir Kemiksiz', 'fleshy@email.com', 'Fleshy'),
     ('Park Ru-han', 'morgan@email.com', 'Morgan'),
     ('Brandon Joel Villegas', 'josedeodo@email.com', 'Josedeodo'),
     ('Lim Hyeon-seung', 'quid@email.com', 'Quid'),
@@ -94,11 +80,21 @@ INSERT INTO jogador (nome, email, nickname) VALUES
     ('Lee Sang-min', 'loki@email.com', 'Loki'),
     ('Edward Ra', 'tactical@email.com', 'Tactical'),
     ('Philippe Laflamme', 'vulcan@email.com', 'Vulcan'),
-    ('Ibrahim Allami', 'fudge@email.com', 'Fudge'),
-    ('Juan Arturo Garcia', 'contractz@email.com', 'Contractz'),
-    ('Yoo Baek-jin', 'zinie@email.com', 'Zinie'),
-    ('Ju Yeong-hoon', 'bvoy@email.com', 'Bvoy'),
-    ('Tristan Stidam', 'zeyzal@email.com', 'Zeyzal'),
+    ('Nguyễn Đăng Khoa', 'pun@email.com', 'Pun'),
+    ('Lê Văn Hoàng Hải', 'hizto@email.com', 'Hizto'),
+    ('Trần Duy Đức', 'dire@email.com', 'Dire'),
+    ('Hoàng Công Nghĩa', 'eddie@email.com', 'Eddie'),
+    ('Trần Đức Hiếu', 'bie@email.com', 'Bie'),
+    ('Hsu Shih-chieh', 'rest@email.com', 'Rest'),
+    ('Zhao Zhiqian', 'shad0w@email.com', 'Shad0w'),
+    ('Han In-woong', 'pout@email.com', 'POUT'),
+    ('Chiu Tzu-chuan', 'doggo@email.com', 'Doggo'),
+    ('Chu Wu Hsin-jung', 'kino@email.com', 'Kino'),
+    ('Ngô Đức Khánh', 'kratos@email.com', 'Kratos'),
+    ('Lương Hải Long', 'gury@email.com', 'Gury'),
+    ('Võ Lê Nhân', 'chika@email.com', 'Chika'),
+    ('Nguyễn Văn Hữu', 'harky@email.com', 'Harky'),
+    ('Nguyễn Hoàng Lam', 'siuloong@email.com', 'SiuLoong'),
     ('Kim Dong-min', 'zest@email.com', 'Zest'),
     ('Raí Yamada', 'curse@email.com', 'Curse'),
     ('Jeong Seong-hoon', 'feisty@email.com', 'Feisty'),
@@ -108,54 +104,8 @@ INSERT INTO jogador (nome, email, nickname) VALUES
     ('Pedro Seixas', 'tatu@email.com', 'Tatu'),
     ('Arthur Machado', 'tutsz@email.com', 'Tutsz'),
     ('Andrey Saraiva', 'ayu@email.com', 'Ayu'),
-    ('Gabriel Dzelme', 'jojo@email.com', 'Jojo'),
-    ('Carlos Felipe Ferreira', 'xyno@email.com', 'xyno'),
-    ('Enzo Candido Ferreira', 'sinatra@email.com', 'Sinatra'),
-    ('Lucas Sebastian Fé', 'kaze@email.com', 'Kaze'),
-    ('Guilherme Rabelo Muniz', 'rabelo@email.com', 'Rabelo'),
-    ('Matheus Ferreira', 'uzent@email.com', 'uZent'),
-    ('Matheus Silva', 'zynts@email.com', 'zynts'),
-    ('Eloy Gonzalez', 'stepz@email.com', 'STEPZ'),
-    ('Gabriel Fuuruti', 'fuuu@email.com', 'Fuuu'),
-    ('Matheus Motta', 'morttheus@email.com', 'Morttheus'),
-    ('José Leal', 'frosty@email.com', 'frosty'),
-    ('Felipe Boal', 'boal@email.com', 'Boal'),
-    ('Marcos Santos de Oliveira Junior', 'cariok@email.com', 'CarioK'),
-    ('Kim Joon-cheol', 'keine@email.com', 'Keine'),
-    ('Park Jeung-hwan', 'hena@email.com', 'Hena'),
-    ('Denilson Oliveira Gonçalves', 'ceos@email.com', 'Ceos'),
-    ('César Berteli França', 'zekas@email.com', 'zekas'),
-    ('Pedro Arthur Gonçalves', 'disamis@email.com', 'Disamis'),
-    ('Jeong Jo-bin', 'mireu@email.com', 'Mireu'),
-    ('Jesper Klarin Strömberg', 'jeskla@email.com', 'Jeskla'),
-    ('Pedro Lemos Soares Maximiniano', 'scamber@email.com', 'scamber'),
-    ('Cristóbal Arróspide', 'zothve@email.com', 'Zothve'),
-    ('Lee Min-gyu', 'peach@email.com', 'Peach'),
-    ('Cristian Sebastián Quispe Yampara', 'cody@email.com', 'cody'),
-    ('Jeong Hyeon-woo', 'bao@email.com', 'BAO'),
-    ('Gabriel Sousa', 'momochi@email.com', 'Momochi'),
-    ('Julián Santiago Orozco Chaves', 'devost@email.com', 'Devost'),
-    ('Piero Aldo Medina Herrera', 'booki@email.com', 'Booki'),
-    ('Eneas Tomas Protti', 'enga@email.com', 'Enga'),
-    ('Cristopher Gustavo González Plaza', 'strensh@email.com', 'Strensh'),
-    ('Carlo Andre Carrion Zapata', 'shiku@email.com', 'Shiku');
-    ('Nguyễn Đăng Khoa', 'pun@email.com', 'Pun'),
-    ('Lê Văn Hoàng Hải', 'hizto@email.com', 'Hizto'),
-    ('Trần Duy Đức', 'dire@email.com', 'Dire'),
-    ('Hoàng Công Nghĩa', 'eddie@email.com', 'Eddie'),
-    ('Trần Đức Hiếu', 'bie@email.com', 'Bie'),
-    ('Hsu Shih-Chieh', 'rest@email.com', 'Rest'),
-    ('Zhao Zhi-Qiang', 'shad0w@email.com', 'Shad0w'),
-    ('Han In-woong', 'pout@email.com', 'POUT'),
-    ('Chiu Tzu-Chuan', 'doggo@email.com', 'Doggo'),
-    ('Chu Wu Hsin-Jung', 'kino@email.com', 'Kino'),
-    ('Ngô Đức Khánh', 'kratos@email.com', 'Kratos'),
-    ('Lương Hải Long', 'gury@email.com', 'Gury'),
-    ('Võ Lê Nhân', 'chika@email.com', 'Chika'),
-    ('Nguyễn Văn Hữu', 'harky@email.com', 'Harky'),
-    ('Nguyễn Hoàng Lam', 'siuloong@email.com', 'SiuLoong');
+    ('Gabriel Dzelme', 'jojo@email.com', 'Jojo');
 
--- 4) EQUIPE: IDs de 1 a 19; idregiao aponta para regiao
 INSERT INTO equipe (nome, tag, idregiao) VALUES
     ('Gen.G', 'GEN', 1),
     ('Hanwha Life Esports', 'HLE', 1),
@@ -163,179 +113,122 @@ INSERT INTO equipe (nome, tag, idregiao) VALUES
     ('Dplus KIA', 'DK', 1),
     ('Anyone''s Legend', 'AL', 2),
     ('Bilibili Gaming', 'BLG', 2),
+    ('Top Esports', 'TES', 2),
     ('Invictus Gaming', 'IG', 2),
-    ('LGD Gaming', 'LGD', 2),
     ('G2 Esports', 'G2', 3),
     ('Movistar KOI', 'MKOI', 3),
     ('Karmine Corp', 'KC', 3),
-    ('Natus Vincere', 'NAVI', 3),
-    ('Team Vitality', 'VIT', 3),
     ('Team Liquid Alienware', 'TLAW', 4),
     ('LYON', 'LYON', 4),
     ('Cloud9 KIA', 'C9', 4),
-    ('Shopify Rebellion', 'SR', 4),
     ('Team Secret Whales', 'TSW', 5),
     ('CTBC Flying Oyster', 'CFO', 5),
-    ('MVK Esports', 'MVK', 5);
+    ('MVK Esports', 'MVK', 5),
     ('LOS', 'LOS', 6),
-    ('FURIA', 'FUR', 6),
-    ('LOUD', 'LLL', 6),
-    ('RED Canids', 'RED', 6),
-    ('paiN Gaming', 'PNG', 6),
-    ('Vivo Keyd Stars', 'VKS', 6),
-    ('Fluxo W7M', 'FXW7', 6),
-    ('Leviatan', 'LEV', 6),
+    ('FURIA', 'FUR', 6);
 
--- 5) FASE: IDs de 1 a 3; idevento = 1
 INSERT INTO fase (nome, formato, idevento) VALUES
     ('Play-In', 'Eliminacao dupla; MD5', 1),
     ('Fase Suíça', 'Sistema suico; MD1/MD3', 1),
     ('Mata-mata', 'Eliminacao simples; MD5', 1);
 
--- 6) JOGADOR_EQUIPE: 95 vinculos; datas de entrada simuladas
 INSERT INTO jogador_equipe (data_entrada, data_saida, funcao, idjogador, idequipe) VALUES
-    ('2026-07-01', NULL, 'Topo', 1, 1),
-    ('2026-07-01', NULL, 'Selva', 2, 1),
-    ('2026-07-01', NULL, 'Meio', 3, 1),
-    ('2026-07-01', NULL, 'Atirador', 4, 1),
-    ('2026-07-01', NULL, 'Suporte', 5, 1),
-    ('2026-07-01', NULL, 'Topo', 6, 2),
-    ('2026-07-01', NULL, 'Selva', 7, 2),
-    ('2026-07-01', NULL, 'Meio', 8, 2),
-    ('2026-07-01', NULL, 'Atirador', 9, 2),
-    ('2026-07-01', NULL, 'Suporte', 10, 2),
-    ('2026-07-01', NULL, 'Topo', 11, 3),
-    ('2026-07-01', NULL, 'Selva', 12, 3),
-    ('2026-07-01', NULL, 'Meio', 13, 3),
-    ('2026-07-01', NULL, 'Atirador', 14, 3),
-    ('2026-07-01', NULL, 'Suporte', 15, 3),
-    ('2026-07-01', NULL, 'Topo', 16, 4),
-    ('2026-07-01', NULL, 'Selva', 17, 4),
-    ('2026-07-01', NULL, 'Meio', 18, 4),
-    ('2026-07-01', NULL, 'Atirador', 19, 4),
-    ('2026-07-01', NULL, 'Suporte', 20, 4),
-    ('2026-07-01', NULL, 'Topo', 21, 5),
-    ('2026-07-01', NULL, 'Selva', 22, 5),
-    ('2026-07-01', NULL, 'Meio', 23, 5),
-    ('2026-07-01', NULL, 'Atirador', 24, 5),
-    ('2026-07-01', NULL, 'Suporte', 25, 5),
-    ('2026-07-01', NULL, 'Topo', 26, 6),
-    ('2026-07-01', NULL, 'Selva', 27, 6),
-    ('2026-07-01', NULL, 'Meio', 28, 6),
-    ('2026-07-01', NULL, 'Atirador', 29, 6),
-    ('2026-07-01', NULL, 'Suporte', 30, 6),
-    ('2026-07-01', NULL, 'Topo', 31, 7),
-    ('2026-07-01', NULL, 'Selva', 32, 7),
-    ('2026-07-01', NULL, 'Meio', 33, 7),
-    ('2026-07-01', NULL, 'Atirador', 34, 7),
-    ('2026-07-01', NULL, 'Suporte', 35, 7),
-    ('2026-07-01', NULL, 'Topo', 36, 8),
-    ('2026-07-01', NULL, 'Selva', 37, 8),
-    ('2026-07-01', NULL, 'Meio', 38, 8),
-    ('2026-07-01', NULL, 'Atirador', 39, 8),
-    ('2026-07-01', NULL, 'Suporte', 40, 8),
-    ('2026-07-01', NULL, 'Topo', 41, 9),
-    ('2026-07-01', NULL, 'Selva', 42, 9),
-    ('2026-07-01', NULL, 'Meio', 43, 9),
-    ('2026-07-01', NULL, 'Atirador', 44, 9),
-    ('2026-07-01', NULL, 'Suporte', 45, 9),
-    ('2026-07-01', NULL, 'Topo', 46, 10),
-    ('2026-07-01', NULL, 'Selva', 47, 10),
-    ('2026-07-01', NULL, 'Meio', 48, 10),
-    ('2026-07-01', NULL, 'Atirador', 49, 10),
-    ('2026-07-01', NULL, 'Suporte', 50, 10),
-    ('2026-07-01', NULL, 'Topo', 51, 11),
-    ('2026-07-01', NULL, 'Selva', 52, 11),
-    ('2026-07-01', NULL, 'Meio', 53, 11),
-    ('2026-07-01', NULL, 'Atirador', 54, 11),
-    ('2026-07-01', NULL, 'Suporte', 55, 11),
-    ('2026-07-01', NULL, 'Topo', 56, 12),
-    ('2026-07-01', NULL, 'Selva', 57, 12),
-    ('2026-07-01', NULL, 'Meio', 58, 12),
-    ('2026-07-01', NULL, 'Atirador', 59, 12),
-    ('2026-07-01', NULL, 'Suporte', 60, 12),
-    ('2026-07-01', NULL, 'Topo', 61, 13),
-    ('2026-07-01', NULL, 'Selva', 62, 13),
-    ('2026-07-01', NULL, 'Meio', 63, 13),
-    ('2026-07-01', NULL, 'Atirador', 64, 13),
-    ('2026-07-01', NULL, 'Suporte', 65, 13),
-    ('2026-07-01', NULL, 'Topo', 66, 14),
-    ('2026-07-01', NULL, 'Selva', 67, 14),
-    ('2026-07-01', NULL, 'Meio', 68, 14),
-    ('2026-07-01', NULL, 'Atirador', 69, 14),
-    ('2026-07-01', NULL, 'Suporte', 70, 14),
-    ('2026-07-01', NULL, 'Topo', 71, 15),
-    ('2026-07-01', NULL, 'Selva', 72, 15),
-    ('2026-07-01', NULL, 'Meio', 73, 15),
-    ('2026-07-01', NULL, 'Atirador', 74, 15),
-    ('2026-07-01', NULL, 'Suporte', 75, 15),
-    ('2026-07-01', NULL, 'Topo', 76, 16),
-    ('2026-07-01', NULL, 'Selva', 77, 16),
-    ('2026-07-01', NULL, 'Meio', 78, 16),
-    ('2026-07-01', NULL, 'Atirador', 79, 16),
-    ('2026-07-01', NULL, 'Suporte', 80, 16),
-    ('2026-07-01', NULL, 'Topo', 81, 17),
-    ('2026-07-01', NULL, 'Selva', 82, 17),
-    ('2026-07-01', NULL, 'Meio', 83, 17),
-    ('2026-07-01', NULL, 'Atirador', 84, 17),
-    ('2026-07-01', NULL, 'Suporte', 85, 17),
-    ('2026-07-01', NULL, 'Topo', 86, 18),
-    ('2026-07-01', NULL, 'Selva', 87, 18),
-    ('2026-07-01', NULL, 'Meio', 88, 18),
-    ('2026-07-01', NULL, 'Atirador', 89, 18),
-    ('2026-07-01', NULL, 'Suporte', 90, 18),
-    ('2026-07-01', NULL, 'Topo', 91, 19),
-    ('2026-07-01', NULL, 'Selva', 92, 19),
-    ('2026-07-01', NULL, 'Meio', 93, 19),
-    ('2026-07-01', NULL, 'Atirador', 94, 19),
-    ('2026-07-01', NULL, 'Suporte', 95, 19),
-    ('2026-07-01', NULL, 'Topo', 96, 20),
-    ('2026-07-01', NULL, 'Selva', 97, 20),
-    ('2026-07-01', NULL, 'Meio', 98, 20),
-    ('2026-07-01', NULL, 'Atirador', 99, 20),
-    ('2026-07-01', NULL, 'Suporte', 100, 20),
-    ('2026-07-01', NULL, 'Topo', 101, 21),
-    ('2026-07-01', NULL, 'Selva', 102, 21),
-    ('2026-07-01', NULL, 'Meio', 103, 21),
-    ('2026-07-01', NULL, 'Atirador', 104, 21),
-    ('2026-07-01', NULL, 'Suporte', 105, 21),
-    ('2026-07-01', NULL, 'Topo', 106, 22),
-    ('2026-07-01', NULL, 'Selva', 107, 22),
-    ('2026-07-01', NULL, 'Meio', 108, 22),
-    ('2026-07-01', NULL, 'Atirador', 109, 22),
-    ('2026-07-01', NULL, 'Suporte', 110, 22),
-    ('2026-07-01', NULL, 'Topo', 111, 23),
-    ('2026-07-01', NULL, 'Selva', 112, 23),
-    ('2026-07-01', NULL, 'Meio', 113, 23),
-    ('2026-07-01', NULL, 'Atirador', 114, 23),
-    ('2026-07-01', NULL, 'Suporte', 115, 23),
-    ('2026-07-01', NULL, 'Topo', 116, 24),
-    ('2026-07-01', NULL, 'Selva', 117, 24),
-    ('2026-07-01', NULL, 'Meio', 118, 24),
-    ('2026-07-01', NULL, 'Atirador', 119, 24),
-    ('2026-07-01', NULL, 'Suporte', 120, 24),
-    ('2026-07-01', NULL, 'Topo', 121, 25),
-    ('2026-07-01', NULL, 'Selva', 122, 25),
-    ('2026-07-01', NULL, 'Meio', 123, 25),
-    ('2026-07-01', NULL, 'Atirador', 124, 25),
-    ('2026-07-01', NULL, 'Suporte', 125, 25);
-    ('2026-07-01', NULL, 'Topo', 126, 26),
-    ('2026-07-01', NULL, 'Selva', 127, 26),
-    ('2026-07-01', NULL, 'Meio', 128, 26),
-    ('2026-07-01', NULL, 'Atirador', 129, 26),
-    ('2026-07-01', NULL, 'Suporte', 130, 26),
-    ('2026-07-01', NULL, 'Topo', 131, 27),
-    ('2026-07-01', NULL, 'Selva', 132, 27),
-    ('2026-07-01', NULL, 'Meio', 133, 27),
-    ('2026-07-01', NULL, 'Atirador', 134, 27),
-    ('2026-07-01', NULL, 'Suporte', 135, 27),
-    ('2026-07-01', NULL, 'Topo', 136, 28),
-    ('2026-07-01', NULL, 'Selva', 137, 28),
-    ('2026-07-01', NULL, 'Meio', 138, 28),
-    ('2026-07-01', NULL, 'Atirador', 139, 28),
-    ('2026-07-01', NULL, 'Suporte', 140, 28);
+    ('2023-11-21', NULL, 'Topo', 1, 1),
+    ('2026-04-27', NULL, 'Selva', 2, 1),
+    ('2021-11-24', NULL, 'Meio', 3, 1),
+    ('2024-12-15', NULL, 'Atirador', 4, 1),
+    ('2025-10-24', NULL, 'Suporte', 5, 1),
+    ('2025-12-16', NULL, 'Topo', 6, 2),
+    ('2026-03-13', NULL, 'Selva', 7, 2),
+    ('2026-04-01', NULL, 'Meio', 8, 2),
+    ('2026-07-31', NULL, 'Atirador', 9, 2),
+    ('2025-10-30', NULL, 'Suporte', 10, 2),
+    ('2025-11-18', NULL, 'Topo', 11, 3),
+    ('2020-03-01', NULL, 'Selva', 12, 3),
+    ('2013-02-13', NULL, 'Meio', 13, 3),
+    ('2026-04-09', NULL, 'Atirador', 14, 3),
+    ('2020-11-18', NULL, 'Suporte', 15, 3),
+    ('2025-10-04', NULL, 'Topo', 16, 4),
+    ('2025-11-26', NULL, 'Selva', 17, 4),
+    ('2017-12-01', NULL, 'Meio', 18, 4),
+    ('2026-03-12', NULL, 'Atirador', 19, 4),
+    ('2026-05-21', NULL, 'Suporte', 20, 4),
+    ('2026-07-30', NULL, 'Topo', 21, 5),
+    ('2025-10-29', NULL, 'Selva', 22, 5),
+    ('2025-12-21', NULL, 'Meio', 23, 5),
+    ('2026-01-09', NULL, 'Atirador', 24, 5),
+    ('2026-03-03', NULL, 'Suporte', 25, 5),
+    ('2022-06-01', NULL, 'Topo', 26, 6),
+    ('2026-05-31', NULL, 'Selva', 27, 6),
+    ('2023-12-10', NULL, 'Meio', 28, 6),
+    ('2025-12-12', NULL, 'Atirador', 29, 6),
+    ('2025-12-14', NULL, 'Suporte', 30, 6),
+    ('2026-02-22', NULL, 'Topo', 31, 7),
+    ('2026-05-03', NULL, 'Selva', 32, 7),
+    ('2026-07-12', NULL, 'Meio', 33, 7),
+    ('2026-01-21', NULL, 'Atirador', 34, 7),
+    ('2025-12-03', NULL, 'Suporte', 35, 7),
+    ('2024-12-01', NULL, 'Topo', 36, 8),
+    ('2026-03-02', NULL, 'Selva', 37, 8),
+    ('2026-06-14', NULL, 'Meio', 38, 8),
+    ('2026-07-20', NULL, 'Atirador', 39, 8),
+    ('2025-11-05', NULL, 'Suporte', 40, 8),
+    ('2021-12-01', NULL, 'Topo', 41, 9),
+    ('2026-04-11', NULL, 'Selva', 42, 9),
+    ('2018-11-29', NULL, 'Meio', 43, 9),
+    ('2025-10-06', NULL, 'Atirador', 44, 9),
+    ('2025-10-08', NULL, 'Suporte', 45, 9),
+    ('2025-11-13', NULL, 'Topo', 46, 10),
+    ('2026-01-22', NULL, 'Selva', 47, 10),
+    ('2026-04-19', NULL, 'Meio', 48, 10),
+    ('2026-04-04', NULL, 'Atirador', 49, 10),
+    ('2026-06-30', NULL, 'Suporte', 50, 10),
+    ('2026-08-05', NULL, 'Topo', 51, 11),
+    ('2025-11-04', NULL, 'Selva', 52, 11),
+    ('2026-02-16', NULL, 'Meio', 53, 11),
+    ('2026-04-10', NULL, 'Atirador', 54, 11),
+    ('2026-04-29', NULL, 'Suporte', 55, 11),
+    ('2026-07-08', NULL, 'Topo', 56, 12),
+    ('2025-12-14', NULL, 'Selva', 57, 12),
+    ('2025-11-12', NULL, 'Meio', 58, 12),
+    ('2026-01-04', NULL, 'Atirador', 59, 12),
+    ('2026-04-01', NULL, 'Suporte', 60, 12),
+    ('2026-05-24', NULL, 'Topo', 61, 13),
+    ('2025-10-13', NULL, 'Selva', 62, 13),
+    ('2025-10-15', NULL, 'Meio', 63, 13),
+    ('2026-02-13', NULL, 'Atirador', 64, 13),
+    ('2026-01-29', NULL, 'Suporte', 65, 13),
+    ('2026-05-13', NULL, 'Topo', 66, 14),
+    ('2026-06-01', NULL, 'Selva', 67, 14),
+    ('2026-06-20', NULL, 'Meio', 68, 14),
+    ('2025-12-13', NULL, 'Atirador', 69, 14),
+    ('2026-01-01', NULL, 'Suporte', 70, 14),
+    ('2026-01-03', NULL, 'Topo', 71, 15),
+    ('2026-03-31', NULL, 'Selva', 72, 15),
+    ('2026-05-06', NULL, 'Meio', 73, 15),
+    ('2026-07-15', NULL, 'Atirador', 74, 15),
+    ('2026-08-03', NULL, 'Suporte', 75, 15),
+    ('2025-12-06', NULL, 'Topo', 76, 16),
+    ('2026-03-03', NULL, 'Selva', 77, 16),
+    ('2026-03-22', NULL, 'Meio', 78, 16),
+    ('2026-05-31', NULL, 'Atirador', 79, 16),
+    ('2026-07-06', NULL, 'Suporte', 80, 16),
+    ('2025-11-25', NULL, 'Topo', 81, 17),
+    ('2025-12-14', NULL, 'Selva', 82, 17),
+    ('2026-02-22', NULL, 'Meio', 83, 17),
+    ('2026-04-16', NULL, 'Atirador', 84, 17),
+    ('2026-07-29', NULL, 'Suporte', 85, 17),
+    ('2026-07-14', NULL, 'Topo', 86, 18),
+    ('2025-11-16', NULL, 'Selva', 87, 18),
+    ('2026-01-25', NULL, 'Meio', 88, 18),
+    ('2026-03-19', NULL, 'Atirador', 89, 18),
+    ('2026-06-14', NULL, 'Suporte', 90, 18),
+    ('2026-06-16', NULL, 'Topo', 91, 19),
+    ('2026-07-22', NULL, 'Selva', 92, 19),
+    ('2025-11-24', NULL, 'Meio', 93, 19),
+    ('2025-12-13', NULL, 'Atirador', 94, 19),
+    ('2026-02-21', NULL, 'Suporte', 95, 19);
 
--- 7) PARTIDA: IDs de 1 a 46; confrontos ordenados cronologicamente
 INSERT INTO partida (duracao, hor_inicio, idfase) VALUES
     (201, '2026-10-15 18:00', 1),
     (107, '2026-10-15 23:00', 1),
@@ -384,54 +277,6 @@ INSERT INTO partida (duracao, hor_inicio, idfase) VALUES
     (144, '2026-11-08 22:00', 3),
     (160, '2026-11-14 19:00', 3);
 
--- 8) PARTIDA_EQUIPE: 92 registros (2 por partida). Estatisticas simuladas.
--- Placares reais das series (referencia textual):
--- Partida 01: 2026-10-15 18:00 UTC - KC 3 x 2 C9
--- Partida 02: 2026-10-15 23:00 UTC - MVK 3 x 0 FUR
--- Partida 03: 2026-10-16 18:00 UTC - KC 3 x 0 MVK
--- Partida 04: 2026-10-16 23:00 UTC - FUR 3 x 1 C9
--- Partida 05: 2026-10-17 18:00 UTC - MVK 3 x 1 FUR
--- Partida 06: 2026-10-18 18:00 UTC - KC 3 x 0 MVK
--- Partida 07: 2026-10-23 17:00 UTC - GEN 1 x 0 IG
--- Partida 08: 2026-10-23 18:00 UTC - HLE 1 x 0 TES
--- Partida 09: 2026-10-23 19:00 UTC - MKOI 1 x 0 BLG
--- Partida 10: 2026-10-23 20:00 UTC - KC 1 x 0 AL
--- Partida 11: 2026-10-23 21:00 UTC - DK 1 x 0 G2
--- Partida 12: 2026-10-23 22:00 UTC - CFO 1 x 0 TLAW
--- Partida 13: 2026-10-23 23:00 UTC - T1 1 x 0 LOS
--- Partida 14: 2026-10-24 00:00 UTC - LYON 1 x 0 TSW
--- Partida 15: 2026-10-24 17:00 UTC - TES 1 x 0 AL
--- Partida 16: 2026-10-24 18:00 UTC - MKOI 1 x 0 CFO
--- Partida 17: 2026-10-24 19:00 UTC - G2 1 x 0 LOS
--- Partida 18: 2026-10-24 20:00 UTC - LYON 1 x 0 KC
--- Partida 19: 2026-10-24 21:00 UTC - IG 1 x 0 TSW
--- Partida 20: 2026-10-24 22:00 UTC - GEN 1 x 0 HLE
--- Partida 21: 2026-10-24 23:00 UTC - DK 1 x 0 T1
--- Partida 22: 2026-10-25 00:00 UTC - BLG 1 x 0 TLAW
--- Partida 23: 2026-10-25 17:00 UTC - IG 1 x 0 HLE
--- Partida 24: 2026-10-25 18:00 UTC - TES 1 x 0 G2
--- Partida 25: 2026-10-25 19:00 UTC - DK 2 x 0 MKOI
--- Partida 26: 2026-10-25 22:00 UTC - GEN 2 x 1 LYON
--- Partida 27: 2026-10-26 17:00 UTC - T1 1 x 0 CFO
--- Partida 28: 2026-10-26 18:00 UTC - BLG 1 x 0 KC
--- Partida 29: 2026-10-26 19:00 UTC - LOS 2 x 0 TSW
--- Partida 30: 2026-10-26 22:00 UTC - TLAW 2 x 0 AL
--- Partida 31: 2026-10-28 20:00 UTC - T1 2 x 0 MKOI
--- Partida 32: 2026-10-28 23:00 UTC - IG 2 x 1 LYON
--- Partida 33: 2026-10-29 20:00 UTC - KC 2 x 0 CFO
--- Partida 34: 2026-10-29 23:00 UTC - TES 2 x 1 BLG
--- Partida 35: 2026-10-30 20:00 UTC - LOS 2 x 1 TLAW
--- Partida 36: 2026-10-30 23:00 UTC - HLE 2 x 0 G2
--- Partida 37: 2026-10-31 17:00 UTC - KC 2 x 0 MKOI
--- Partida 38: 2026-10-31 20:00 UTC - LYON 2 x 1 LOS
--- Partida 39: 2026-10-31 23:00 UTC - BLG 2 x 0 HLE
--- Partida 40: 2026-11-03 22:00 UTC - IG 3 x 1 TES
--- Partida 41: 2026-11-04 22:00 UTC - GEN 3 x 0 LYON
--- Partida 42: 2026-11-05 22:00 UTC - BLG 3 x 0 DK
--- Partida 43: 2026-11-06 22:00 UTC - T1 3 x 1 KC
--- Partida 44: 2026-11-07 22:00 UTC - GEN 3 x 0 IG
--- Partida 45: 2026-11-08 22:00 UTC - BLG 3 x 1 T1
--- Partida 46: 2026-11-14 19:00 UTC - BLG 3 x 1 GEN
 INSERT INTO partida_equipe (idpartida, idequipe, vencedor, abates, mortes, assistencias, ouro_total) VALUES
     (1, 11, TRUE, 116, 66, 251, 291250),
     (1, 14, FALSE, 66, 116, 125, 256750),
@@ -526,7 +371,6 @@ INSERT INTO partida_equipe (idpartida, idequipe, vencedor, abates, mortes, assis
     (46, 6, TRUE, 73, 57, 158, 238000),
     (46, 1, FALSE, 57, 73, 117, 205400);
 
--- 9) PREMIACAO: valores em USD; conversao explicita para tipo MONEY
 INSERT INTO premiacao (posicao, valor, idevento, idequipe) VALUES
     (1, 1000000::numeric::money, 1, 6),
     (2, 800000::numeric::money, 1, 1),
@@ -548,7 +392,6 @@ INSERT INTO premiacao (posicao, valor, idevento, idequipe) VALUES
     (18, 40000::numeric::money, 1, 19),
     (19, 30000::numeric::money, 1, 14);
 
--- 10) TRANSMISSAO: 2 por partida (YouTube e Twitch); visualizacoes simuladas
 INSERT INTO transmissao (plataforma, visualizacoes, idpartida) VALUES
     ('YouTube', 149537, 1),
     ('Twitch', 109162, 1),
